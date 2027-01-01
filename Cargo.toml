@@ -1,0 +1,11 @@
+[package]
+name = "adv360-tui"
+version = "0.1.0"
+edition = "2024"
+description = "Terminal app for remapping the Kinesis Advantage360 (SmartSet) keyboard"
+
+[dependencies]
+ratatui = "0.30"
+
+[dev-dependencies]
+tempfile = "3.27.0"
