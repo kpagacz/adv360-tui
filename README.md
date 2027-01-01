@@ -61,3 +61,7 @@ To try it without the keyboard, or to edit a copy, give it a folder:
 
 Key names and file syntax come from Kinesis' Direct Programming Guide (8-8-25) and
 action token list (3-31-23). This project is not affiliated with Kinesis.
+
+## License
+
+[MIT](LICENSE)

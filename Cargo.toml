@@ -3,6 +3,7 @@ name = "adv360-tui"
 version = "0.1.0"
 edition = "2024"
 description = "Terminal app for remapping the Kinesis Advantage360 (SmartSet) keyboard"
+license = "MIT"
 
 [dependencies]
 ratatui = "0.30"
